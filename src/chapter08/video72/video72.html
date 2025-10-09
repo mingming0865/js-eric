@@ -38,18 +38,39 @@
 
 <body>
     <h1>video 72</h1>
+    <div style="margin-left: 10px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 15px;">
+        <div>
+            <label for="">Title</label>
+            <input type="text" id="title">
+        </div>
+        <div>
+            <label for="">Author</label>
+            <input type="text" id="author">
+        </div>
+        <div>
+            <label for="">Content</label>
+            <input type="text" id="content">
+        </div>
+        <div>
+            <button id="saveBlog">Save</button>
+        </div>
+    </div>
     <table id="blogs">
         <thead>
-            <th>Id</th>
-            <th>Title</th>
-            <th>Author</th>
-            <th>Content</th>
-            <th>Action</th>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Content</th>
+                <th>Action</th>
+            </tr>
         </thead>
-
+        <tbody></tbody>
     </table>
 
+    <!-- Đặt script ở cuối body -->
     <script src="./video72.js"></script>
 </body>
+
 
 </html>
